@@ -4,6 +4,7 @@ on:
   push:
     branches: ["main"]
     paths:
+      - "index.html"
       - "Pertemuan-09-Struktur-Data/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -33,7 +34,7 @@ jobs:
       - name: Upload website artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "./Pertemuan-09-Struktur-Data"
+          path: "./"
 
       - name: Deploy to GitHub Pages
         id: deployment
