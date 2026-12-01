@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10172a">
+  <meta name="description" content="Laboratorium interaktif Struktur Data — Pertemuan 9 Topics in Programming.">
+  <title>Struktur Data — Pertemuan 09</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">⌘</span><span>TOPICS<span class="brand-muted"> / LAB</span><small>PROGRAMMING CLASS</small></span></a>
+    <div class="course-label">MATERI PEMBELAJARAN</div>
+    <nav id="main-nav" aria-label="Navigasi materi">
+      <button class="nav-item active" data-page="overview"><span>◈</span> Ikhtisar <kbd>01</kbd></button>
+      <div class="nav-caption">STRUKTUR DATA</div>
+      <button class="nav-item" data-page="array"><span>▦</span> Array</button>
+      <button class="nav-item" data-page="linked"><span>⌁</span> Linked List</button>
+      <button class="nav-item" data-page="stack"><span>▤</span> Stack</button>
+      <button class="nav-item" data-page="queue"><span>⇥</span> Queue</button>
+      <button class="nav-item" data-page="tree"><span>⑂</span> Tree</button>
+      <button class="nav-item" data-page="graph"><span>✣</span> Graph</button>
+      <div class="nav-caption">UJI PEMAHAMAN</div>
+      <button class="nav-item" data-page="compare"><span>⊞</span> Perbandingan</button>
+      <button class="nav-item" data-page="quiz"><span>✳</span> Kuis interaktif</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="live-dot"></div><span>Interactive learning mode</span><div class="version">v1.0</div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div class="breadcrumb">TOPICS IN PROGRAMMING <span>/</span> <b>PERTEMUAN 09</b></div><div class="top-right"><span class="top-pill">● VANILLA JS</span><button class="icon-btn" id="reset-all" title="Reset simulasi">↻</button></div></header>
+    <div class="content" id="content">
+      <section class="hero">
+        <div class="hero-copy"><div class="eyebrow"><span></span> PERTEMUAN 09 · COMPUTER SCIENCE</div><h1>Data Structures<span class="accent">.</span></h1>
+          <p>Kenali cara data disimpan, diatur, dan diakses. Pelajari konsepnya, lalu buktikan cara kerjanya melalui simulasi interaktif.</p>
+          <div class="hero-actions"><button class="primary-btn" data-goto="array">Mulai eksplorasi <span>↗</span></button><span class="read-time">◷ 25 menit pembelajaran</span></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi node struktur data"><div class="art-orbit orbit-a"></div><div class="art-orbit orbit-b"></div><div class="art-line l1"></div><div class="art-line l2"></div><div class="art-line l3"></div><div class="art-node n1">01</div><div class="art-node n2">02</div><div class="art-node n3">03</div><div class="art-node n4">04</div><div class="art-center">DATA<br><b>FLOW</b></div><span class="art-tag">STRUCTURE / 09</span></div>
+      </section>
+      <div class="section-heading"><div><div class="eyebrow">LEARNING PATH</div><h2>Jelajahi materi</h2></div><span class="muted">6 konsep utama · 2 materi pendukung</span></div>
+      <div class="topic-grid">
+        <button class="topic-card" data-goto="array"><span class="card-icon cyan">▦</span><span class="card-index">01 / LINEAR</span><b>Array</b><small>Data berurutan dalam indeks.</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-goto="linked"><span class="card-icon purple">⌁</span><span class="card-index">02 / LINEAR</span><b>Linked List</b><small>Node yang saling terhubung.</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-goto="stack"><span class="card-icon orange">▤</span><span class="card-index">03 / LINEAR</span><b>Stack</b><small>Prinsip LIFO.</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-goto="queue"><span class="card-icon green">⇥</span><span class="card-index">04 / LINEAR</span><b>Queue</b><small>Prinsip FIFO.</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-goto="tree"><span class="card-icon yellow">⑂</span><span class="card-index">05 / NON-LINEAR</span><b>Tree</b><small>Data berbentuk hierarki.</small><span class="card-arrow">↗</span></button>
+        <button class="topic-card" data-goto="graph"><span class="card-icon pink">✣</span><span class="card-index">06 / NON-LINEAR</span><b>Graph</b><small>Vertex dan edge.</small><span class="card-arrow">↗</span></button>
+      </div>
+      <section class="concept-strip"><div><div class="eyebrow">FUNDAMENTAL CONCEPT</div><h2>Apa itu Struktur Data?</h2><p>Struktur data adalah metode untuk mengorganisasi, menyimpan, dan mengelola data agar dapat diakses serta dimodifikasi secara efisien. Pemilihan struktur data memengaruhi performa algoritma.</p></div><div class="concept-stats"><div><b>06</b><span>Struktur utama</span></div><div><b>02</b><span>Kategori besar</span></div><div><b>∞</b><span>Solusi yang mungkin</span></div></div></section>
+      <footer>TOPICS IN PROGRAMMING <span>·</span> DATA STRUCTURES <span class="footer-right">LEARN BY DOING — 2026</span></footer>
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body></html>
