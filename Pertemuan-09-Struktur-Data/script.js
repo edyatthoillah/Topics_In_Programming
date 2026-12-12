@@ -172,7 +172,7 @@ function answer(i){
 function quizEvents(){
  $$('#options .quiz-option').forEach(b=>b.onclick=()=>answer(Number(b.dataset.answer)));
  $('#next-question').onclick=()=>{
-  if(quizIndex===quiz.length-1){$('#content').innerHTML=`<section class="panel" style="max-width:650px;margin:70px auto;text-align:center;padding:45px"><div class="eyebrow" style="justify-content:center">QUIZ COMPLETED</div><h1 style="font-size:48px;margin:20px 0">${score}/${quiz.length}</h1><h2>${score>=4?'Luar biasa!':'Tetap semangat belajar!'}</h2><p class="operation-log">Kamu menjawab ${score} dari ${quiz.length} pertanyaan dengan benar.</p><button class="primary-btn" id="again">Coba lagi ↻</button></section>` $('#again').onclick=restartQuiz;return;}
+  if(quizIndex===quiz.length-1){$('#content').innerHTML=`<section class="panel" style="max-width:650px;margin:70px auto;text-align:center;padding:45px"><div class="eyebrow" style="justify-content:center">QUIZ COMPLETED</div><h1 style="font-size:48px;margin:20px 0">${score}/${quiz.length}</h1><h2>${score>=4?'Luar biasa!':'Tetap semangat belajar!'}</h2><p class="operation-log">Kamu menjawab ${score} dari ${quiz.length} pertanyaan dengan benar.</p><button class="primary-btn" id="again">Coba lagi ↻</button></section>`; $('#again').onclick=restartQuiz;return;}
   quizIndex++;answered=false;render();
  };
  $('#restart-quiz').onclick=restartQuiz;
